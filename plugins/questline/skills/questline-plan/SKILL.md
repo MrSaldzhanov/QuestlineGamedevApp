@@ -187,8 +187,9 @@ fi
 3. **Не коммить и не пушь без разрешения пользователя.** Получив его:
    `git -C "$Q" add plan && git -C "$Q" commit -m "…" && git -C "$Q" push origin questline`.
    Если push отклонён (приложение успело записать board.json) — `git pull --rebase` и снова push.
-4. Напомни: на репозиторий должно быть установлено приложение Questline
+4. Напомни: на GitHub на репозиторий должно быть установлено приложение Questline
    (`https://github.com/apps/questlinegamedev/installations/new`), иначе телефон его не увидит.
+   На GitLab установка не нужна: участникам хватит роли Developer в проекте и входа по токену.
 
 ### 8. Отчёт пользователю
 
@@ -196,7 +197,8 @@ fi
 * если пользователь ещё не подключал Questline — дай две ссылки: приложение для Android
   https://github.com/MrSaldzhanov/QuestlineGamedevApp/raw/main/Questline.apk и установка на репозиторий
   https://github.com/apps/questlinegamedev/installations/new (в приложении: «Начать» → войти
-  через GitHub → выбрать репозиторий);
+  через GitHub → выбрать репозиторий). Репозиторий на GitLab — вкладка GitLab, вход по
+  личному токену с правом `api`, без установки приложения;
 * сколько недель, задач и часов в плане и сколько в бэклоге;
 * даты вех и последней недели;
 * что стоит на неделе 1;
